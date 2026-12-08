@@ -1,0 +1,129 @@
+{
+  "scenario": "results",
+  "instance": "RC101",
+  "inputs_sha256": {
+    "pool.json": "b6e6716a3ba92be29b2e1a47ffdac821deb2df71a2e9d01b3ca79d89fbb18858",
+    "initial_schedule.json": "750a9cd3a5cad9507a37b5700cc999d4362f51ea0d23adb54ad2bde6efdc6673",
+    "parameters.json": "30fb01e160be037bd9d95b683dfa1dec083ccc04496b29c69c601d33c23a4fa9",
+    "cost_matrix.json": "1b205e1c946ca5c0f3d367159d2da8dc3bbe7c593f1117f8109e9de2f3fa181c"
+  },
+  "variable_ids": [
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V1-1",
+    "V1-2",
+    "V1-3",
+    "V6-1",
+    "V6-2",
+    "V4-1"
+  ],
+  "fixed_routes": {
+    "3": [
+      21,
+      23,
+      19,
+      18,
+      25
+    ],
+    "5": [
+      22,
+      20,
+      24
+    ]
+  },
+  "results": {
+    "fixed": {
+      "status": "MATCH",
+      "feasible_count": 3,
+      "fleet_best_min": "557.0859592926363640",
+      "all_business_optima": [
+        {
+          "bits": "001001101",
+          "selected": [
+            "V2-3",
+            "V1-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "001100101",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "100010101",
+          "selected": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ],
+      "min_energy": "557.0859592926363640",
+      "all_ground_states": [
+        {
+          "bits": "001001101",
+          "selected": [
+            "V2-3",
+            "V1-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "001100101",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "100010101",
+          "selected": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    "joint": {
+      "status": "MATCH",
+      "feasible_count": 4,
+      "fleet_best_min": "553.9946483787412215",
+      "all_business_optima": [
+        {
+          "bits": "010010011",
+          "selected": [
+            "V2-2",
+            "V1-2",
+            "V6-2",
+            "V4-1"
+          ]
+        }
+      ],
+      "min_energy": "553.9946483787412215",
+      "all_ground_states": [
+        {
+          "bits": "010010011",
+          "selected": [
+            "V2-2",
+            "V1-2",
+            "V6-2",
+            "V4-1"
+          ]
+        }
+      ]
+    }
+  }
+}

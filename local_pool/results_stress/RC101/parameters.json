@@ -1,0 +1,40 @@
+{
+  "raw_source": "https://www.sintef.no/globalassets/project/top/vrptw/solomon/solomon-100.zip",
+  "sha256": "ef6893ffd9746ad96de8e4da6e64e2c4ba6e08a1c7eb9457276a9f1caf01ca12",
+  "capacity": 200,
+  "fleet_upper_bound": 25,
+  "rows": "depot 0 and customers 1..N",
+  "parameters": {
+    "cases": [
+      "C101",
+      "R101",
+      "RC101"
+    ],
+    "customers": 25,
+    "km_per_coordinate_unit": 0.5,
+    "minutes_per_time_unit": 1.0,
+    "speed_kmh": 30.0,
+    "battery_kwh": 32.0,
+    "reserve_kwh": 1.6,
+    "kwh_per_km": 0.2,
+    "plug_kw": 11.0,
+    "charge_efficiency": 0.9,
+    "initial_soc_by_vehicle": [
+      0.1,
+      0.12
+    ],
+    "other_initial_soc": 0.85,
+    "plugs": 1,
+    "slot_minutes": 15,
+    "charge_window_start": -30,
+    "charge_window_end": 60,
+    "max_local_vehicles": 4,
+    "max_options_per_vehicle": 3,
+    "seed": 42,
+    "neighbors": 5,
+    "hidden": 64,
+    "epochs": 300,
+    "learning_rate": 0.01,
+    "balance_weight": 0.1
+  }
+}

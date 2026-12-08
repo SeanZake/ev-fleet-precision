@@ -1,0 +1,19 @@
+{
+  "case_sha256": {
+    "C101": "a6da75152d182d60ecd2c6f854296f5be452f92282d096adebcf5d99a7f16516",
+    "C102": "f89a0e2a760cc7448a4ca72b88e5b29b94d64b5548f3320f42a6230025ead653",
+    "R101": "3f3655182bc0fe44ce5de65fdcd2ee2f9c7fb9ed055f923635151d9d6f76d3ed",
+    "R102": "eeb23171b7e4fbfc80bf000ca770329109900fbd7273fa8b9d1f95b7dfe683c3",
+    "RC101": "ef6893ffd9746ad96de8e4da6e64e2c4ba6e08a1c7eb9457276a9f1caf01ca12",
+    "RC102": "36acd349d34a577c7fadd61f78517c2cb74bd06a490273800c288f341e5785a4"
+  },
+  "source": "https://www.sintef.no/globalassets/project/top/vrptw/solomon/solomon-100.zip",
+  "source_archive_sha256": "8a0a72cbe6b7f8f9988ace4ebde0378ec34943acaaac47f2c408915e41887747",
+  "stage3_config_sha256": "ef12e9dcdb9241991edcffb924fa0b9c542e64d26c25536a3c72296a00b7ca0c",
+  "charge_window_start_min": {"loose": -90, "medium": -60, "tight": -30},
+  "widths": [4, 6, 8, 10, 12, 14],
+  "targets": ["J", "hJ"],
+  "modes": ["joint", "fixed"],
+  "primary": {"mode": "joint", "target": "J", "widths": [8, 14]},
+  "rounding": "nearest, ties to even; signed symmetric codes; same full scale max(abs(h),abs(J)) within each reference model across all widths and targets"
+}

@@ -1,0 +1,70 @@
+{
+  "model": {
+    "variable_ids": [
+      "V3-1",
+      "V4-1",
+      "V2-1"
+    ],
+    "mode": "fixed",
+    "penalty": "1.0000000000000000",
+    "outside_cost": "0",
+    "baseline": "282.3065499895745755",
+    "adjusted_cost": [
+      "0E-16",
+      "0E-14",
+      "0E-16"
+    ],
+    "spread": "0E-16",
+    "qubo_constant": "286.3065499895745755",
+    "Q": [
+      [
+        "-1.0000000000000000",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1.0000000000000000",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1.0000000000000000"
+      ]
+    ],
+    "ising_offset": "284.8065499895745755",
+    "h": [
+      "-0.5000000000000000",
+      "-0.5000000000000000",
+      "-0.5000000000000000"
+    ],
+    "J": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "convention": "Q and J upper triangle; diagonal of Q linear; s=2*x-1; bitstring left to right in variable_ids order",
+    "coefficient_units": "decimal minutes, unquantized; exact relative to serialized arc costs"
+  },
+  "reference": {
+    "cost_by_legal_state": {},
+    "best_fleet_min": null,
+    "optima": [],
+    "reference_ground": [
+      "111"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "scipy_version": "1.17.1",
+  "small_exhaustive_certificate_checks": 16,
+  "cases": {
+    "R101": {
+      "independently_replayed": 100,
+      "milp_objective_min": 618.3299155462686,
+      "dfs_objective_min": 618.3299155462686,
+      "covered_by_feasible_witnesses": 100
+    },
+    "RC101": {
+      "independently_replayed": 100,
+      "milp_objective_min": 529.8293642345013,
+      "dfs_objective_min": 529.8293642345013,
+      "covered_by_feasible_witnesses": 100
+    }
+  },
+  "input_hashes": {
+    "config.json": "ef12e9dcdb9241991edcffb924fa0b9c542e64d26c25536a3c72296a00b7ca0c",
+    "data\\R101.txt": "3f3655182bc0fe44ce5de65fdcd2ee2f9c7fb9ed055f923635151d9d6f76d3ed",
+    "data\\RC101.txt": "ef6893ffd9746ad96de8e4da6e64e2c4ba6e08a1c7eb9457276a9f1caf01ca12",
+    "R101\\initial_schedule.json": "b636f3381bb565e9a4e9d83abca4ddf60c720a32611d7baaca6d1f950a9b11a1",
+    "R101\\pool.json": "b71966b055ffb4a362a653f423420c5da3de8faf97454209cfddfafa475b9ffb",
+    "RC101\\initial_schedule.json": "750a9cd3a5cad9507a37b5700cc999d4362f51ea0d23adb54ad2bde6efdc6673",
+    "RC101\\pool.json": "b6e6716a3ba92be29b2e1a47ffdac821deb2df71a2e9d01b3ca79d89fbb18858",
+    "routing.py": "4512534f46f43745b15c2255cc7c74676947555604ada5e2daba4c554957a618"
+  }
+}

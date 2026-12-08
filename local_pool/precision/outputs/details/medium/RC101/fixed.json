@@ -1,0 +1,1529 @@
+{
+  "case": "RC101",
+  "mode": "fixed",
+  "level": "medium",
+  "frozen_sha256": "6e8d9550d321089564aa3c418532473f2c18bd8ab06792c364d886213cbbb323",
+  "variable_ids": [
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V1-1",
+    "V1-2",
+    "V6-1",
+    "V6-2",
+    "V4-1"
+  ],
+  "original_optima": [],
+  "experiments": [
+    {
+      "target": "J",
+      "width": 4,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/28000000000000000",
+      "maximum_code": 7,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "J",
+      "width": 6,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/124000000000000000",
+      "maximum_code": 31,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          2,
+          17
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          5,
+          6,
+          9
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "J",
+      "width": 8,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/508000000000000000",
+      "maximum_code": 127,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          36
+        ],
+        [
+          0,
+          2,
+          71
+        ],
+        [
+          0,
+          3,
+          18
+        ],
+        [
+          0,
+          4,
+          18
+        ],
+        [
+          0,
+          6,
+          36
+        ],
+        [
+          1,
+          2,
+          36
+        ],
+        [
+          1,
+          3,
+          18
+        ],
+        [
+          1,
+          4,
+          18
+        ],
+        [
+          2,
+          3,
+          18
+        ],
+        [
+          2,
+          4,
+          18
+        ],
+        [
+          2,
+          6,
+          36
+        ],
+        [
+          3,
+          4,
+          36
+        ],
+        [
+          5,
+          6,
+          36
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "J",
+      "width": 10,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/2044000000000000000",
+      "maximum_code": 511,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          143
+        ],
+        [
+          0,
+          2,
+          286
+        ],
+        [
+          0,
+          3,
+          71
+        ],
+        [
+          0,
+          4,
+          71
+        ],
+        [
+          0,
+          6,
+          143
+        ],
+        [
+          1,
+          2,
+          143
+        ],
+        [
+          1,
+          3,
+          71
+        ],
+        [
+          1,
+          4,
+          71
+        ],
+        [
+          2,
+          3,
+          71
+        ],
+        [
+          2,
+          4,
+          71
+        ],
+        [
+          2,
+          6,
+          143
+        ],
+        [
+          3,
+          4,
+          143
+        ],
+        [
+          5,
+          6,
+          143
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "J",
+      "width": 12,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/8188000000000000000",
+      "maximum_code": 2047,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          573
+        ],
+        [
+          0,
+          2,
+          1146
+        ],
+        [
+          0,
+          3,
+          286
+        ],
+        [
+          0,
+          4,
+          286
+        ],
+        [
+          0,
+          6,
+          573
+        ],
+        [
+          1,
+          2,
+          573
+        ],
+        [
+          1,
+          3,
+          286
+        ],
+        [
+          1,
+          4,
+          286
+        ],
+        [
+          2,
+          3,
+          286
+        ],
+        [
+          2,
+          4,
+          286
+        ],
+        [
+          2,
+          6,
+          573
+        ],
+        [
+          3,
+          4,
+          573
+        ],
+        [
+          5,
+          6,
+          573
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "J",
+      "width": 14,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/32764000000000000000",
+      "maximum_code": 8191,
+      "h_codes": null,
+      "J_codes": [
+        [
+          0,
+          1,
+          2292
+        ],
+        [
+          0,
+          2,
+          4584
+        ],
+        [
+          0,
+          3,
+          1146
+        ],
+        [
+          0,
+          4,
+          1146
+        ],
+        [
+          0,
+          6,
+          2292
+        ],
+        [
+          1,
+          2,
+          2292
+        ],
+        [
+          1,
+          3,
+          1146
+        ],
+        [
+          1,
+          4,
+          1146
+        ],
+        [
+          2,
+          3,
+          1146
+        ],
+        [
+          2,
+          4,
+          1146
+        ],
+        [
+          2,
+          6,
+          2292
+        ],
+        [
+          3,
+          4,
+          2292
+        ],
+        [
+          5,
+          6,
+          2292
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 4,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/28000000000000000",
+      "maximum_code": 7,
+      "h_codes": [
+        7,
+        6,
+        7,
+        3,
+        3,
+        0,
+        5,
+        -2
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 6,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/124000000000000000",
+      "maximum_code": 31,
+      "h_codes": [
+        31,
+        26,
+        31,
+        13,
+        13,
+        0,
+        20,
+        -9
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          2,
+          17
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          6,
+          9
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          5,
+          6,
+          9
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 8,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/508000000000000000",
+      "maximum_code": 127,
+      "h_codes": [
+        127,
+        107,
+        127,
+        53,
+        53,
+        0,
+        84,
+        -36
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          36
+        ],
+        [
+          0,
+          2,
+          71
+        ],
+        [
+          0,
+          3,
+          18
+        ],
+        [
+          0,
+          4,
+          18
+        ],
+        [
+          0,
+          6,
+          36
+        ],
+        [
+          1,
+          2,
+          36
+        ],
+        [
+          1,
+          3,
+          18
+        ],
+        [
+          1,
+          4,
+          18
+        ],
+        [
+          2,
+          3,
+          18
+        ],
+        [
+          2,
+          4,
+          18
+        ],
+        [
+          2,
+          6,
+          36
+        ],
+        [
+          3,
+          4,
+          36
+        ],
+        [
+          5,
+          6,
+          36
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 10,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/2044000000000000000",
+      "maximum_code": 511,
+      "h_codes": [
+        511,
+        429,
+        511,
+        214,
+        214,
+        0,
+        337,
+        -143
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          143
+        ],
+        [
+          0,
+          2,
+          286
+        ],
+        [
+          0,
+          3,
+          71
+        ],
+        [
+          0,
+          4,
+          71
+        ],
+        [
+          0,
+          6,
+          143
+        ],
+        [
+          1,
+          2,
+          143
+        ],
+        [
+          1,
+          3,
+          71
+        ],
+        [
+          1,
+          4,
+          71
+        ],
+        [
+          2,
+          3,
+          71
+        ],
+        [
+          2,
+          4,
+          71
+        ],
+        [
+          2,
+          6,
+          143
+        ],
+        [
+          3,
+          4,
+          143
+        ],
+        [
+          5,
+          6,
+          143
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 12,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/8188000000000000000",
+      "maximum_code": 2047,
+      "h_codes": [
+        2047,
+        1718,
+        2047,
+        859,
+        859,
+        0,
+        1349,
+        -573
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          573
+        ],
+        [
+          0,
+          2,
+          1146
+        ],
+        [
+          0,
+          3,
+          286
+        ],
+        [
+          0,
+          4,
+          286
+        ],
+        [
+          0,
+          6,
+          573
+        ],
+        [
+          1,
+          2,
+          573
+        ],
+        [
+          1,
+          3,
+          286
+        ],
+        [
+          1,
+          4,
+          286
+        ],
+        [
+          2,
+          3,
+          286
+        ],
+        [
+          2,
+          4,
+          286
+        ],
+        [
+          2,
+          6,
+          573
+        ],
+        [
+          3,
+          4,
+          573
+        ],
+        [
+          5,
+          6,
+          573
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "hJ",
+      "width": 14,
+      "full_scale": "101398497831762627/4000000000000000",
+      "step": "101398497831762627/32764000000000000000",
+      "maximum_code": 8191,
+      "h_codes": [
+        8191,
+        6876,
+        8191,
+        3438,
+        3438,
+        0,
+        5400,
+        -2292
+      ],
+      "J_codes": [
+        [
+          0,
+          1,
+          2292
+        ],
+        [
+          0,
+          2,
+          4584
+        ],
+        [
+          0,
+          3,
+          1146
+        ],
+        [
+          0,
+          4,
+          1146
+        ],
+        [
+          0,
+          6,
+          2292
+        ],
+        [
+          1,
+          2,
+          2292
+        ],
+        [
+          1,
+          3,
+          1146
+        ],
+        [
+          1,
+          4,
+          1146
+        ],
+        [
+          2,
+          3,
+          1146
+        ],
+        [
+          2,
+          4,
+          1146
+        ],
+        [
+          2,
+          6,
+          2292
+        ],
+        [
+          3,
+          4,
+          2292
+        ],
+        [
+          5,
+          6,
+          2292
+        ]
+      ],
+      "ground": [
+        {
+          "bits": "00100101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00101101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "00110101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-3",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10000101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10001101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-2",
+            "V6-1",
+            "V4-1"
+          ]
+        },
+        {
+          "bits": "10010101",
+          "business_min": null,
+          "original_optimum": false,
+          "candidate_ids": [
+            "V2-1",
+            "V1-1",
+            "V6-1",
+            "V4-1"
+          ]
+        }
+      ]
+    }
+  ]
+}

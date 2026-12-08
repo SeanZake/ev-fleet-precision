@@ -1,0 +1,107 @@
+{
+  "scenario": "results_stress",
+  "instance": "C101",
+  "inputs_sha256": {
+    "pool.json": "495e8275972d8d86133d0b2624d99474fc8b83a0100bbf49a5ec8a03b0dcdab3",
+    "initial_schedule.json": "61b3ae55cfa1fff407263a11f6fc6faf05c15cc39176eeefba8a1407d4340458",
+    "parameters.json": "dd598e7468a916900639cacedfaedddbb89bc0f434bea20f81b476b09d20fe70",
+    "cost_matrix.json": "2c91f1430df75f211045f67fb289e7a8c3425d841daaa25f800034f9ab68f6ad"
+  },
+  "variable_ids": [
+    "V1-1",
+    "V1-2",
+    "V1-3",
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V3-1",
+    "V3-2"
+  ],
+  "fixed_routes": {},
+  "results": {
+    "fixed": {
+      "status": "MATCH",
+      "feasible_count": 2,
+      "fleet_best_min": "191.8136197786562062",
+      "all_business_optima": [
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ],
+      "min_energy": "191.8136197786562062",
+      "all_ground_states": [
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ]
+    },
+    "joint": {
+      "status": "MATCH",
+      "feasible_count": 3,
+      "fleet_best_min": "191.8136197786562062",
+      "all_business_optima": [
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ],
+      "min_energy": "191.8136197786562062",
+      "all_ground_states": [
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ]
+    }
+  }
+}

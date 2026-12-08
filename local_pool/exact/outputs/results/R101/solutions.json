@@ -1,0 +1,137 @@
+{
+  "scenario": "results",
+  "instance": "R101",
+  "inputs_sha256": {
+    "pool.json": "b71966b055ffb4a362a653f423420c5da3de8faf97454209cfddfafa475b9ffb",
+    "initial_schedule.json": "b636f3381bb565e9a4e9d83abca4ddf60c720a32611d7baaca6d1f950a9b11a1",
+    "parameters.json": "11341b62470c7bce484ffb42847e33996b8ab5c448a3aca16536da1b504478da",
+    "cost_matrix.json": "49bf6cd87a093d7bbd4981d39631192bc8c9c414c387271ae5d283b9a30b610f"
+  },
+  "variable_ids": [
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V1-1",
+    "V1-2",
+    "V1-3",
+    "V7-1",
+    "V8-1"
+  ],
+  "fixed_routes": {
+    "3": [
+      2,
+      21
+    ],
+    "4": [
+      12,
+      9,
+      3,
+      24
+    ],
+    "5": [
+      11,
+      19,
+      10
+    ],
+    "6": [
+      23,
+      22,
+      4,
+      25
+    ]
+  },
+  "results": {
+    "fixed": {
+      "status": "MATCH",
+      "feasible_count": 2,
+      "fleet_best_min": "632.7954587589025395",
+      "all_business_optima": [
+        {
+          "bits": "00110011",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V7-1",
+            "V8-1"
+          ]
+        },
+        {
+          "bits": "10000111",
+          "selected": [
+            "V2-1",
+            "V1-3",
+            "V7-1",
+            "V8-1"
+          ]
+        }
+      ],
+      "min_energy": "632.7954587589025395",
+      "all_ground_states": [
+        {
+          "bits": "00110011",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V7-1",
+            "V8-1"
+          ]
+        },
+        {
+          "bits": "10000111",
+          "selected": [
+            "V2-1",
+            "V1-3",
+            "V7-1",
+            "V8-1"
+          ]
+        }
+      ]
+    },
+    "joint": {
+      "status": "MATCH",
+      "feasible_count": 3,
+      "fleet_best_min": "632.7954587589025395",
+      "all_business_optima": [
+        {
+          "bits": "00110011",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V7-1",
+            "V8-1"
+          ]
+        },
+        {
+          "bits": "10000111",
+          "selected": [
+            "V2-1",
+            "V1-3",
+            "V7-1",
+            "V8-1"
+          ]
+        }
+      ],
+      "min_energy": "632.7954587589025395",
+      "all_ground_states": [
+        {
+          "bits": "00110011",
+          "selected": [
+            "V2-3",
+            "V1-1",
+            "V7-1",
+            "V8-1"
+          ]
+        },
+        {
+          "bits": "10000111",
+          "selected": [
+            "V2-1",
+            "V1-3",
+            "V7-1",
+            "V8-1"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "scenario": "results",
+  "instance": "C101",
+  "inputs_sha256": {
+    "pool.json": "8db8d4e836e89b40273b2c3dab45cc48ede1e16a9a223ef84ae07f63af7c938a",
+    "initial_schedule.json": "b66a97421025b45069640e926aafccc96a10ad4f3e723fd565bc003647e38073",
+    "parameters.json": "e894627e8916713c745554764c1538a1bee7bca729c221d17bbe18826680854c",
+    "cost_matrix.json": "2c91f1430df75f211045f67fb289e7a8c3425d841daaa25f800034f9ab68f6ad"
+  },
+  "variable_ids": [
+    "V1-1",
+    "V1-2",
+    "V1-3",
+    "V2-1",
+    "V2-2",
+    "V2-3",
+    "V3-1",
+    "V3-2"
+  ],
+  "fixed_routes": {},
+  "results": {
+    "fixed": {
+      "status": "MATCH",
+      "feasible_count": 3,
+      "fleet_best_min": "191.8136197786562062",
+      "all_business_optima": [
+        {
+          "bits": "00100110",
+          "selected": [
+            "V1-3",
+            "V2-3",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ],
+      "min_energy": "191.8136197786562062",
+      "all_ground_states": [
+        {
+          "bits": "00100110",
+          "selected": [
+            "V1-3",
+            "V2-3",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ]
+    },
+    "joint": {
+      "status": "MATCH",
+      "feasible_count": 4,
+      "fleet_best_min": "191.8136197786562062",
+      "all_business_optima": [
+        {
+          "bits": "00100110",
+          "selected": [
+            "V1-3",
+            "V2-3",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ],
+      "min_energy": "191.8136197786562062",
+      "all_ground_states": [
+        {
+          "bits": "00100110",
+          "selected": [
+            "V1-3",
+            "V2-3",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "00110010",
+          "selected": [
+            "V1-3",
+            "V2-1",
+            "V3-1"
+          ]
+        },
+        {
+          "bits": "10001010",
+          "selected": [
+            "V1-1",
+            "V2-2",
+            "V3-1"
+          ]
+        }
+      ]
+    }
+  }
+}

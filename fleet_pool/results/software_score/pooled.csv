@@ -1,0 +1,5 @@
+﻿matrix,submission,reads,feasible_reads,raw_feasible_rate,business_optimal_reads,raw_business_optimum_rate,best_feasible_loss_min,mean_feasible_loss_min,no_feasible_reads,illegal_reads_below_every_legal_energy
+R101_ALNS100_J08.csv,ALL,96,0,0.0,0,0.0,,,1,96
+R101_ALNS100_J14.csv,ALL,96,85,0.8854166666666666,1,0.010416666666666666,0.0,38.98202781852794,0,0
+RC101_ALNS100_J08.csv,ALL,96,0,0.0,0,0.0,,,1,96
+RC101_ALNS100_J14.csv,ALL,96,65,0.6770833333333334,1,0.010416666666666666,0.0,19.067413235072724,0,0

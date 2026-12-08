@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "fc8155fb7271c2ff36abda8ad2d9e7812bf1cc1ec58089c61d5f3de4c7e5bbb8",
+  "frozen_manifest_sha256": "bdba1baea70ab8daadc0501408f875395468122433ea3941f2a85167a40f4a43",
+  "analysis_sha256": "c72d3ac33fc7f44b065a7e84940f3100743062fb3d1de512ac16b15e4117ed9c",
+  "cases": 18,
+  "model_width_evaluations": 432
+}

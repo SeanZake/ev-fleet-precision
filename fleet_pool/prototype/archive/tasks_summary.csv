@@ -1,0 +1,5 @@
+matrix,total_candidates,precision_reducer_bits,target_bits,best_qubo_energy_hardware,best_qubo_energy_after_flip_sweep
+R101_ALNS100_J08,100,8,1000,-0.1172163036,-0.1295014548
+R101_ALNS100_J14,100,14,,-0.2043575412,-0.3190134592
+RC101_ALNS100_J08,98,8,1000,-0.8953537141,-0.898503872
+RC101_ALNS100_J14,100,14,,-0.1055098537,-0.148584585

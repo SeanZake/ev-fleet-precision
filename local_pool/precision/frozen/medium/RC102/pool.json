@@ -1,0 +1,725 @@
+{
+  "source": 1,
+  "local": [
+    1,
+    3,
+    4,
+    2
+  ],
+  "original_rivals": [],
+  "fixed_vehicles": {},
+  "fixed_slots": [],
+  "fixed_errors": [],
+  "move_order": 11,
+  "receiver": 4,
+  "candidates": [
+    {
+      "route": [
+        12,
+        14,
+        15,
+        16,
+        9,
+        10,
+        13,
+        17
+      ],
+      "depart_min": 15,
+      "return_min": 213.4916286289917,
+      "km": 58.981128852302355,
+      "drive_min": 117.96225770460471,
+      "demand": 150,
+      "wait_min": 0.5293709243869955,
+      "slack_min": 4.611730518596708,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 12,
+          "arrival": 47.38826948140329,
+          "start": 47.38826948140329,
+          "end": 57.38826948140329,
+          "km_so_far": 16.194134740701646,
+          "load_after": 130,
+          "soc_kwh": 12.33617305185967
+        },
+        {
+          "customer": 14,
+          "arrival": 60.38826948140329,
+          "start": 60.38826948140329,
+          "end": 70.38826948140328,
+          "km_so_far": 17.694134740701646,
+          "load_after": 120,
+          "soc_kwh": 12.03617305185967
+        },
+        {
+          "customer": 15,
+          "arrival": 76.21922137624858,
+          "start": 76.21922137624858,
+          "end": 86.21922137624858,
+          "km_so_far": 20.609610688124295,
+          "load_after": 100,
+          "soc_kwh": 11.453077862375139
+        },
+        {
+          "customer": 16,
+          "arrival": 88.21922137624858,
+          "start": 88.21922137624858,
+          "end": 98.21922137624858,
+          "km_so_far": 21.609610688124295,
+          "load_after": 80,
+          "soc_kwh": 11.25307786237514
+        },
+        {
+          "customer": 9,
+          "arrival": 109.39956126374753,
+          "start": 109.39956126374753,
+          "end": 119.39956126374753,
+          "km_so_far": 27.19978063187377,
+          "load_after": 60,
+          "soc_kwh": 10.135043873625245
+        },
+        {
+          "customer": 10,
+          "arrival": 124.39956126374753,
+          "start": 124.39956126374753,
+          "end": 134.39956126374753,
+          "km_so_far": 29.69978063187377,
+          "load_after": 30,
+          "soc_kwh": 9.635043873625245
+        },
+        {
+          "customer": 13,
+          "arrival": 141.470629075613,
+          "start": 142.0,
+          "end": 152.0,
+          "km_so_far": 33.23531453780651,
+          "load_after": 20,
+          "soc_kwh": 8.927937092438697
+        },
+        {
+          "customer": 17,
+          "arrival": 163.18033988749895,
+          "start": 163.18033988749895,
+          "end": 173.18033988749895,
+          "km_so_far": 38.82548448155598,
+          "load_after": 0,
+          "soc_kwh": 7.809903103688803
+        }
+      ],
+      "vehicle": 1,
+      "plug": 1,
+      "slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "charge_from": -60,
+      "charge_to": 15,
+      "initial_kwh": 3.2,
+      "charged_kwh": 12.375,
+      "depart_kwh": 15.575,
+      "use_kwh": 11.796225770460472,
+      "return_kwh": 3.7787742295395272,
+      "id": "V1-1",
+      "action": "send",
+      "move_order": 11
+    },
+    {
+      "route": [
+        7,
+        6,
+        8,
+        5,
+        3,
+        1,
+        4,
+        2
+      ],
+      "depart_min": 0,
+      "return_min": 226.1640959272095,
+      "km": 49.759717493268425,
+      "drive_min": 99.51943498653685,
+      "demand": 170,
+      "wait_min": 46.64466094067263,
+      "slack_min": 1.02691248142375,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 7,
+          "arrival": 35.35533905932737,
+          "start": 35.35533905932737,
+          "end": 45.35533905932737,
+          "km_so_far": 17.67766952966369,
+          "load_after": 150,
+          "soc_kwh": 23.66446609406726
+        },
+        {
+          "customer": 6,
+          "arrival": 48.35533905932737,
+          "start": 95.0,
+          "end": 105.0,
+          "km_so_far": 19.17766952966369,
+          "load_after": 130,
+          "soc_kwh": 23.36446609406726
+        },
+        {
+          "customer": 8,
+          "arrival": 110.8309518948453,
+          "start": 110.8309518948453,
+          "end": 120.8309518948453,
+          "km_so_far": 22.09314547708634,
+          "load_after": 120,
+          "soc_kwh": 22.78137090458273
+        },
+        {
+          "customer": 5,
+          "arrival": 127.90201970671077,
+          "start": 127.90201970671077,
+          "end": 137.90201970671077,
+          "km_so_far": 25.628679383019076,
+          "load_after": 100,
+          "soc_kwh": 22.074264123396183
+        },
+        {
+          "customer": 3,
+          "arrival": 139.90201970671077,
+          "start": 139.90201970671077,
+          "end": 149.90201970671077,
+          "km_so_far": 26.628679383019076,
+          "load_after": 90,
+          "soc_kwh": 21.874264123396184
+        },
+        {
+          "customer": 1,
+          "arrival": 152.90201970671077,
+          "start": 152.90201970671077,
+          "end": 162.90201970671077,
+          "km_so_far": 28.128679383019076,
+          "load_after": 70,
+          "soc_kwh": 21.574264123396183
+        },
+        {
+          "customer": 4,
+          "arrival": 169.97308751857625,
+          "start": 169.97308751857625,
+          "end": 179.97308751857625,
+          "km_so_far": 31.664213288951814,
+          "load_after": 30,
+          "soc_kwh": 20.867157342209637
+        },
+        {
+          "customer": 2,
+          "arrival": 185.35825232571077,
+          "start": 185.35825232571077,
+          "end": 195.35825232571077,
+          "km_so_far": 34.356795692519064,
+          "load_after": 0,
+          "soc_kwh": 20.328640861496186
+        }
+      ],
+      "vehicle": 3,
+      "plug": null,
+      "slots": [],
+      "charge_from": null,
+      "charge_to": null,
+      "initial_kwh": 27.2,
+      "charged_kwh": 0.0,
+      "depart_kwh": 27.2,
+      "use_kwh": 9.951943498653685,
+      "return_kwh": 17.248056501346312,
+      "id": "V3-1",
+      "action": "keep",
+      "move_order": null
+    },
+    {
+      "route": [
+        22,
+        20,
+        24
+      ],
+      "depart_min": 0,
+      "return_min": 193.0570962859162,
+      "km": 38.0285481429581,
+      "drive_min": 76.0570962859162,
+      "demand": 60,
+      "wait_min": 87.0,
+      "slack_min": 30.0,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 22,
+          "arrival": 35.0,
+          "start": 92.0,
+          "end": 102.0,
+          "km_so_far": 17.5,
+          "load_after": 20,
+          "soc_kwh": 23.7
+        },
+        {
+          "customer": 20,
+          "arrival": 104.0,
+          "start": 122.0,
+          "end": 132.0,
+          "km_so_far": 18.5,
+          "load_after": 10,
+          "soc_kwh": 23.5
+        },
+        {
+          "customer": 24,
+          "arrival": 136.0,
+          "start": 148.0,
+          "end": 158.0,
+          "km_so_far": 20.5,
+          "load_after": 0,
+          "soc_kwh": 23.099999999999998
+        }
+      ],
+      "vehicle": 4,
+      "plug": null,
+      "slots": [],
+      "charge_from": null,
+      "charge_to": null,
+      "initial_kwh": 27.2,
+      "charged_kwh": 0.0,
+      "depart_kwh": 27.2,
+      "use_kwh": 7.605709628591621,
+      "return_kwh": 19.594290371408377,
+      "id": "V4-1",
+      "action": "keep",
+      "move_order": null
+    },
+    {
+      "route": [
+        11,
+        22,
+        20,
+        24
+      ],
+      "depart_min": 0,
+      "return_min": 193.0570962859162,
+      "km": 57.59554326144527,
+      "drive_min": 115.19108652289054,
+      "demand": 100,
+      "wait_min": 37.86600976302567,
+      "slack_min": 12.392118991506095,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 11,
+          "arrival": 33.52610922848042,
+          "start": 59.0,
+          "end": 69.0,
+          "km_so_far": 16.76305461424021,
+          "load_after": 60,
+          "soc_kwh": 23.847389077151956
+        },
+        {
+          "customer": 22,
+          "arrival": 109.6078810084939,
+          "start": 109.6078810084939,
+          "end": 119.6078810084939,
+          "km_so_far": 37.06699511848716,
+          "load_after": 20,
+          "soc_kwh": 19.786600976302566
+        },
+        {
+          "customer": 20,
+          "arrival": 121.6078810084939,
+          "start": 122.0,
+          "end": 132.0,
+          "km_so_far": 38.06699511848716,
+          "load_after": 10,
+          "soc_kwh": 19.586600976302567
+        },
+        {
+          "customer": 24,
+          "arrival": 136.0,
+          "start": 148.0,
+          "end": 158.0,
+          "km_so_far": 40.06699511848716,
+          "load_after": 0,
+          "soc_kwh": 19.186600976302564
+        }
+      ],
+      "vehicle": 4,
+      "plug": null,
+      "slots": [],
+      "charge_from": null,
+      "charge_to": null,
+      "initial_kwh": 27.2,
+      "charged_kwh": 0.0,
+      "depart_kwh": 27.2,
+      "use_kwh": 11.519108652289056,
+      "return_kwh": 15.680891347710944,
+      "id": "V4-2",
+      "action": "receive",
+      "move_order": 11
+    },
+    {
+      "route": [
+        19,
+        23,
+        18,
+        21,
+        25
+      ],
+      "depart_min": 0,
+      "return_min": 209.27692569068708,
+      "km": 53.365009358560755,
+      "drive_min": 106.73001871712151,
+      "demand": 120,
+      "wait_min": 52.54690697356558,
+      "slack_min": 6.5968757625671515,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 19,
+          "arrival": 40.049968789001575,
+          "start": 72.0,
+          "end": 82.0,
+          "km_so_far": 20.024984394500787,
+          "load_after": 80,
+          "soc_kwh": 9.735003121099844
+        },
+        {
+          "customer": 23,
+          "arrival": 88.40312423743285,
+          "start": 88.40312423743285,
+          "end": 98.40312423743285,
+          "km_so_far": 23.22654651321721,
+          "load_after": 50,
+          "soc_kwh": 9.094690697356558
+        },
+        {
+          "customer": 18,
+          "arrival": 104.40312423743285,
+          "start": 104.40312423743285,
+          "end": 114.40312423743285,
+          "km_so_far": 26.22654651321721,
+          "load_after": 30,
+          "soc_kwh": 8.494690697356557
+        },
+        {
+          "customer": 21,
+          "arrival": 118.40312423743285,
+          "start": 118.40312423743285,
+          "end": 128.40312423743285,
+          "km_so_far": 28.22654651321721,
+          "load_after": 20,
+          "soc_kwh": 8.094690697356558
+        },
+        {
+          "customer": 25,
+          "arrival": 133.40312423743285,
+          "start": 154.0,
+          "end": 164.0,
+          "km_so_far": 30.72654651321721,
+          "load_after": 0,
+          "soc_kwh": 7.594690697356557
+        }
+      ],
+      "vehicle": 2,
+      "plug": 1,
+      "slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "charge_from": -60,
+      "charge_to": 0,
+      "initial_kwh": 3.84,
+      "charged_kwh": 9.9,
+      "depart_kwh": 13.74,
+      "use_kwh": 10.673001871712152,
+      "return_kwh": 3.066998128287848,
+      "id": "V2-1",
+      "action": "keep",
+      "move_order": null
+    },
+    {
+      "route": [
+        19,
+        23,
+        18,
+        21,
+        25
+      ],
+      "depart_min": 30,
+      "return_min": 209.27692569068708,
+      "km": 53.365009358560755,
+      "drive_min": 106.73001871712151,
+      "demand": 120,
+      "wait_min": 22.54690697356557,
+      "slack_min": 6.5968757625671515,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 19,
+          "arrival": 70.04996878900158,
+          "start": 72.0,
+          "end": 82.0,
+          "km_so_far": 20.024984394500787,
+          "load_after": 80,
+          "soc_kwh": 9.735003121099844
+        },
+        {
+          "customer": 23,
+          "arrival": 88.40312423743285,
+          "start": 88.40312423743285,
+          "end": 98.40312423743285,
+          "km_so_far": 23.22654651321721,
+          "load_after": 50,
+          "soc_kwh": 9.094690697356558
+        },
+        {
+          "customer": 18,
+          "arrival": 104.40312423743285,
+          "start": 104.40312423743285,
+          "end": 114.40312423743285,
+          "km_so_far": 26.22654651321721,
+          "load_after": 30,
+          "soc_kwh": 8.494690697356557
+        },
+        {
+          "customer": 21,
+          "arrival": 118.40312423743285,
+          "start": 118.40312423743285,
+          "end": 128.40312423743285,
+          "km_so_far": 28.22654651321721,
+          "load_after": 20,
+          "soc_kwh": 8.094690697356558
+        },
+        {
+          "customer": 25,
+          "arrival": 133.40312423743285,
+          "start": 154.0,
+          "end": 164.0,
+          "km_so_far": 30.72654651321721,
+          "load_after": 0,
+          "soc_kwh": 7.594690697356557
+        }
+      ],
+      "vehicle": 2,
+      "plug": 1,
+      "slots": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "charge_from": -30,
+      "charge_to": 30,
+      "initial_kwh": 3.84,
+      "charged_kwh": 9.9,
+      "depart_kwh": 13.74,
+      "use_kwh": 10.673001871712152,
+      "return_kwh": 3.066998128287848,
+      "id": "V2-2",
+      "action": "keep",
+      "move_order": null
+    },
+    {
+      "route": [
+        19,
+        23,
+        18,
+        21,
+        25
+      ],
+      "depart_min": 15,
+      "return_min": 209.27692569068708,
+      "km": 53.365009358560755,
+      "drive_min": 106.73001871712151,
+      "demand": 120,
+      "wait_min": 37.54690697356558,
+      "slack_min": 6.5968757625671515,
+      "time_load_ok": true,
+      "visits": [
+        {
+          "customer": 19,
+          "arrival": 55.049968789001575,
+          "start": 72.0,
+          "end": 82.0,
+          "km_so_far": 20.024984394500787,
+          "load_after": 80,
+          "soc_kwh": 9.735003121099844
+        },
+        {
+          "customer": 23,
+          "arrival": 88.40312423743285,
+          "start": 88.40312423743285,
+          "end": 98.40312423743285,
+          "km_so_far": 23.22654651321721,
+          "load_after": 50,
+          "soc_kwh": 9.094690697356558
+        },
+        {
+          "customer": 18,
+          "arrival": 104.40312423743285,
+          "start": 104.40312423743285,
+          "end": 114.40312423743285,
+          "km_so_far": 26.22654651321721,
+          "load_after": 30,
+          "soc_kwh": 8.494690697356557
+        },
+        {
+          "customer": 21,
+          "arrival": 118.40312423743285,
+          "start": 118.40312423743285,
+          "end": 128.40312423743285,
+          "km_so_far": 28.22654651321721,
+          "load_after": 20,
+          "soc_kwh": 8.094690697356558
+        },
+        {
+          "customer": 25,
+          "arrival": 133.40312423743285,
+          "start": 154.0,
+          "end": 164.0,
+          "km_so_far": 30.72654651321721,
+          "load_after": 0,
+          "soc_kwh": 7.594690697356557
+        }
+      ],
+      "vehicle": 2,
+      "plug": 1,
+      "slots": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "charge_from": -45,
+      "charge_to": 15,
+      "initial_kwh": 3.84,
+      "charged_kwh": 9.9,
+      "depart_kwh": 13.74,
+      "use_kwh": 10.673001871712152,
+      "return_kwh": 3.066998128287848,
+      "id": "V2-3",
+      "action": "keep",
+      "move_order": null
+    }
+  ],
+  "conflicts": [
+    {
+      "a": "V1-1",
+      "b": "V2-1",
+      "same_slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "a": "V1-1",
+      "b": "V2-2",
+      "same_slots": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "a": "V1-1",
+      "b": "V2-3",
+      "same_slots": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  ],
+  "fixed_feasible_count": 0,
+  "joint_feasible_count": 0,
+  "joint_witness": null
+}

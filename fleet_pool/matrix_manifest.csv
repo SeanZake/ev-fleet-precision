@@ -1,0 +1,5 @@
+﻿matrix,case,model,host_bits,device_setting,rows,columns,active_variables,strict_upper_nonzero,density_over_4950,components,reference_opt_min,ground_classification,ground_legal_loss_min,sa_reads,sa_feasible,sa_business_optimal,sha256
+R101_ALNS100_J08.csv,R101,J_only,8,native_14_requested,100,100,100,1793,0.3622222222222222,1,618.3299155462686,all_ground_states_illegal_by_witness,,96,0,0,0a614c6c0b2ae3ddb7d2138a40af649023009d0ad2ffe38bb9e6912121a9ce29
+R101_ALNS100_J14.csv,R101,J_only,14,native_14_requested,100,100,100,1793,0.3622222222222222,1,618.3299155462686,all_ground_states_legal_by_lower_bound,0.0,96,85,1,8ebf39b35f14eea05d423362f596b509dd6d935b0e6fac76cd41d72f61f05e4e
+RC101_ALNS100_J08.csv,RC101,J_only,8,native_14_requested,100,100,100,2231,0.4507070707070707,1,529.8293642345013,all_ground_states_illegal_by_witness,,96,0,0,06f1236330f32667e992deef5efd593dc07e9f01b998a037d66a00dcf964f41f
+RC101_ALNS100_J14.csv,RC101,J_only,14,native_14_requested,100,100,100,2607,0.5266666666666666,1,529.8293642345013,all_ground_states_legal_by_lower_bound,58.439692595619704,96,65,1,82133427845a0b52e630d9085d37c5dc24a7714a583d775969468a6ce2fbc55c

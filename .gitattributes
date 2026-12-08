@@ -1,0 +1,4 @@
+# These archived inputs are read and verified byte for byte.
+*.csv -text
+*.json -text
+*.sha256 -text

@@ -1,0 +1,91 @@
+{
+  "scenario": "results_stress",
+  "instance": "R101",
+  "inputs_sha256": {
+    "pool.json": "fd8370d99d5d3e1cc9ffa37543ea389414631602422f3840f5d9051b5e3df61e",
+    "initial_schedule.json": "a38eac4c5fa0f24c7c4457bba71095b23b0d4212122bd662e45345f6b7e860a2",
+    "parameters.json": "95c8e513a759648b886788ee5de040f8114ca74ecb1eee4d41c0061b9769bc29",
+    "cost_matrix.json": "49bf6cd87a093d7bbd4981d39631192bc8c9c414c387271ae5d283b9a30b610f"
+  },
+  "variable_ids": [
+    "V2-1",
+    "V2-2",
+    "V3-1",
+    "V6-1"
+  ],
+  "fixed_routes": {
+    "8": [
+      18,
+      20,
+      1
+    ],
+    "4": [
+      12,
+      9,
+      3,
+      24
+    ],
+    "5": [
+      11,
+      19,
+      10
+    ],
+    "7": [
+      7,
+      8,
+      17
+    ]
+  },
+  "results": {
+    "fixed": {
+      "status": "INFEASIBLE_POOL",
+      "feasible_count": 0,
+      "fleet_best_min": null,
+      "all_business_optima": [],
+      "min_energy": "554.7881093833974545",
+      "all_ground_states": [
+        {
+          "bits": "0111",
+          "selected": [
+            "V2-2",
+            "V3-1",
+            "V6-1"
+          ]
+        },
+        {
+          "bits": "1011",
+          "selected": [
+            "V2-1",
+            "V3-1",
+            "V6-1"
+          ]
+        }
+      ]
+    },
+    "joint": {
+      "status": "INFEASIBLE_POOL",
+      "feasible_count": 0,
+      "fleet_best_min": null,
+      "all_business_optima": [],
+      "min_energy": "554.7881093833974545",
+      "all_ground_states": [
+        {
+          "bits": "0111",
+          "selected": [
+            "V2-2",
+            "V3-1",
+            "V6-1"
+          ]
+        },
+        {
+          "bits": "1011",
+          "selected": [
+            "V2-1",
+            "V3-1",
+            "V6-1"
+          ]
+        }
+      ]
+    }
+  }
+}

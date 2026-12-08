@@ -1,0 +1,92 @@
+{
+  "model": {
+    "variable_ids": [
+      "V2-1",
+      "V2-2",
+      "V3-1",
+      "V6-1"
+    ],
+    "mode": "joint",
+    "penalty": "1.000000000000000",
+    "outside_cost": "341.3970742883941915",
+    "baseline": "553.7881093833974545",
+    "adjusted_cost": [
+      "0E-15",
+      "0E-15",
+      "0E-15",
+      "0E-15"
+    ],
+    "spread": "0E-15",
+    "qubo_constant": "557.7881093833974545",
+    "Q": [
+      [
+        "-1.000000000000000",
+        "2.000000000000000",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1.000000000000000",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1.000000000000000",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1.000000000000000"
+      ]
+    ],
+    "ising_offset": "556.2881093833974545",
+    "h": [
+      "0E-15",
+      "0E-15",
+      "-0.500000000000000",
+      "-0.500000000000000"
+    ],
+    "J": [
+      [
+        "0",
+        "0.500000000000000",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "convention": "Q and J upper triangle; diagonal of Q linear; s=2*x-1; bitstring left to right in variable_ids order",
+    "coefficient_units": "decimal minutes, unquantized; exact relative to serialized arc costs"
+  },
+  "reference": {
+    "cost_by_legal_state": {},
+    "best_fleet_min": null,
+    "optima": [],
+    "reference_ground": [
+      "0111",
+      "1011"
+    ]
+  }
+}

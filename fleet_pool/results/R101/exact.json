@@ -1,0 +1,148 @@
+{
+  "instance": "R101",
+  "raw_data_sha256": "3f3655182bc0fe44ce5de65fdcd2ee2f9c7fb9ed055f923635151d9d6f76d3ed",
+  "cost_ticks_per_minute": 10000000000000000,
+  "exact_best_cost_ticks": 6183299155462685915,
+  "old_best_min": 632.7954587589026,
+  "best_min": 618.3299155462686,
+  "business_optima_1based": [
+    [
+      2,
+      24,
+      50,
+      60,
+      69,
+      80,
+      87,
+      93
+    ],
+    [
+      1,
+      26,
+      50,
+      60,
+      69,
+      81,
+      87,
+      93
+    ],
+    [
+      1,
+      27,
+      50,
+      60,
+      69,
+      81,
+      87,
+      93
+    ]
+  ],
+  "legal_count": 597,
+  "old_legal_count": 3,
+  "unique_vehicle_routes": 96,
+  "unique_sequences": 88,
+  "vehicles": 8,
+  "distinct_order_sets": 88,
+  "reference_stats": {
+    "active_variables": 100,
+    "nonzero_diagonal": 100,
+    "strict_upper_nonzero": 1793,
+    "upper_density": 0.3622222222222222,
+    "min_degree": 6,
+    "max_degree": 58,
+    "component_sizes": [
+      100
+    ]
+  },
+  "penalty_min": 552.6541476758202,
+  "exactly_one_rows": 29,
+  "cross_vehicle_charger_conflict_pairs": 216,
+  "encodings": {
+    "8": {
+      "file": "R101_ALNS100_J08.csv",
+      "sha256": "0a614c6c0b2ae3ddb7d2138a40af649023009d0ad2ffe38bb9e6912121a9ce29",
+      "active_variables": 100,
+      "nonzero_diagonal": 99,
+      "strict_upper_nonzero": 1793,
+      "upper_density": 0.3622222222222222,
+      "min_degree": 6,
+      "max_degree": 58,
+      "component_sizes": [
+        100
+      ],
+      "min_over_legal_count": 1,
+      "business_optima_at_min_over_legal": 0,
+      "min_over_legal_worst_loss_min": 25.96168950584485,
+      "best_legal_encoded_1based": [
+        [
+          8,
+          28,
+          42,
+          57,
+          70,
+          81,
+          87,
+          94
+        ]
+      ],
+      "illegal_exclusion_certified": false,
+      "illegal_certificate_margin_min": -20498.810693584084,
+      "l1_bound_margin_min": -58598.937387798935,
+      "cardinality_bound_margin_min": -20498.810693584084,
+      "exported_units_per_minute": "1040257/50000000000",
+      "J_nonzero_codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "14": {
+      "file": "R101_ALNS100_J14.csv",
+      "sha256": "8ebf39b35f14eea05d423362f596b509dd6d935b0e6fac76cd41d72f61f05e4e",
+      "active_variables": 100,
+      "nonzero_diagonal": 100,
+      "strict_upper_nonzero": 1793,
+      "upper_density": 0.3622222222222222,
+      "min_degree": 6,
+      "max_degree": 58,
+      "component_sizes": [
+        100
+      ],
+      "min_over_legal_count": 1,
+      "business_optima_at_min_over_legal": 1,
+      "min_over_legal_worst_loss_min": 0.0,
+      "best_legal_encoded_1based": [
+        [
+          2,
+          24,
+          50,
+          60,
+          69,
+          80,
+          87,
+          93
+        ]
+      ],
+      "illegal_exclusion_certified": true,
+      "illegal_certificate_margin_min": 317.2916956610578,
+      "l1_bound_margin_min": -645.2394199410176,
+      "cardinality_bound_margin_min": 317.2916956610578,
+      "exported_units_per_minute": "1040257/50000000000",
+      "J_nonzero_codes": [
+        46,
+        92,
+        138,
+        184,
+        230,
+        276,
+        322,
+        368,
+        460
+      ]
+    }
+  }
+}
